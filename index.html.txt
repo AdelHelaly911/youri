@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -112,10 +112,6 @@
     </div>
   </div>
 
-  <audio id="music" loop>
-    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
-  </audio>
-
   <script>
     const hearts = document.querySelector('.hearts');
 
@@ -132,6 +128,7 @@
     setInterval(createHeart, 300);
 
     function moveNo(btn) {
+      btn.style.position = "absolute";
       btn.style.top = Math.random() * 200 - 100 + 'px';
       btn.style.left = Math.random() * 200 - 100 + 'px';
     }
@@ -139,7 +136,6 @@
     function yesClick() {
       document.getElementById('text').innerHTML =
         "Yaaaay 😍💋 I knew it!<br>You made my heart so happy 💕";
-      document.getElementById('music').play();
     }
   </script>
 
